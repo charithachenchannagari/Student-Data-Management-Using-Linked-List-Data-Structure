@@ -1,7 +1,6 @@
 1. Project Description
 The Student Record Management System is a menu-driven C application that
 stores and manages student records using a singly linked list.
-
 Each student record contains a roll number, name, percentage, and a
 pointer to the next node. The application uses dynamic memory allocation
 to create records and file handling to save records in student.dat so
