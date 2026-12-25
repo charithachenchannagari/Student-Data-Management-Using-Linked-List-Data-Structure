@@ -85,7 +85,7 @@ This approach keeps roll numbers unique among the current records and allows del
 | `R / r` | Reverse the linked list |
 | `E / e` | Exit the program |
 
-## 🔗 How the Linked List Works
+## 🔗 Linked List Works
 
 Each student is stored in a dynamically allocated node. The `next` pointer in each node points to the following node. The last node's `next` pointer is `NULL`.
 
@@ -155,7 +155,7 @@ The file `student.dat` is used to retain student data between program runs.
                      END
 ```
 
-## ✨ Features
+## Features
 
 - Add student records dynamically
 - Automatically assign the smallest available roll number
